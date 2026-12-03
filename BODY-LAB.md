@@ -14,5 +14,3 @@ La implementación organiza la experiencia en tres niveles y combina informació
 
 ![Imagen del proyecto](imagenes/body-lab.jpeg)
 
-## Video y registro iterativo
-Pendientes de incorporar evidencia original.
