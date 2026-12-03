@@ -20,7 +20,7 @@ Portafolio académico que reúne los once proyectos desarrollados durante el sem
 | 06 | Penalty Shootout | Videojuego de penales con controlador físico. | [Abrir](https://2605-ac.github.io/Penalty-Shootout/) | [Git](https://github.com/2605-ac/Penalty-Shootout) | [Video](https://youtube.com/shorts/5MluAP-ZHik?si=Aby0jTuMU80zwD-5) |
 | 07 | Energía Monstruosa | Medidor de intensidad de voz con retroalimentación luminosa. | [Abrir](https://2605-ac.github.io/Portafolio/energia-monstruosa.html) | [Git](https://github.com/2605-ac/Energiaa_monstruosa) | [Video](https://youtube.com/shorts/6EmCK0yLP7w?si=mJq5HDEPj-f__eF3) |
 | 08 | BLINK | Cambio de color del cabello mediante parpadeo y visión por computador. | [Abrir](https://2605-ac.github.io/Portafolio/blink.html) | [Git](https://github.com/2605-ac/Blink) | [Video](https://youtube.com/shorts/zB7eB6LKHK0?si=dYOf8QzuTWRZXSbE) |
-| 09 | Realidad Aumentada | Visualización de un automóvil 3D mediante marcador y cámara. | [Abrir](https://2605-ac.github.io/Portafolio/realidad-aumentada.html) | [Git](https://github.com/2605-ac/Realidad_Aumentada) | — |
+| 09 | Realidad Aumentada | Visualización de un automóvil 3D mediante marcador y cámara. | [Abrir](https://2605-ac.github.io/Portafolio/realidad-aumentada.html) | [Git](https://github.com/2605-ac/Realidad_Aumentada) | [Video](https://youtube.com/shorts/k-PHF4Qb4lI?si=tHyjcXJ6ElBHGVEG) |
 | 10 | Body Lab | Experiencia educativa interactiva sobre hepatitis B. | [Abrir](https://2605-ac.github.io/Portafolio/body-lab.html) | [Git](https://github.com/2605-ac/Body-Lab) | — |
 | 11 | ORBIT VR | Exploración espacial inmersiva con A-Frame y WebXR. | [Abrir](https://2605-ac.github.io/Portafolio/orbit-vr.html) | [Git](https://github.com/2605-ac/Orbit-VR) | — |
 
