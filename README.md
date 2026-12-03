@@ -12,17 +12,17 @@ Portafolio académico que reúne los once proyectos desarrollados durante el sem
 
 | N.º | Proyecto | Descripción | Experiencia | Repositorio | Video |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Lámina de Interfaz | Análisis visual de los controles de un microondas. | [Abrir](https://2605-ac.github.io/Lamina-Interfaz/) | [Git](https://github.com/2605-ac/Lamina-Interfaz) | Pendiente |
-| 02 | Instrumentos de Juego | Interacción audiovisual mediante teclado. | [Abrir](https://2605-ac.github.io/Instrumentos-juego/) | [Git](https://github.com/2605-ac/Instrumentos-juego) | Pendiente |
+| 01 | Lámina de Interfaz | Análisis visual de los controles de un microondas. | [Abrir](https://2605-ac.github.io/Lamina-Interfaz/) | [Git](https://github.com/2605-ac/Lamina-Interfaz) | — |
+| 02 | Instrumentos de Juego | Interacción audiovisual mediante teclado. | [Abrir](https://2605-ac.github.io/Instrumentos-juego/) | [Git](https://github.com/2605-ac/Instrumentos-juego) | — |
 | 03 | Monitor de Audio | Control físico de reproducción musical en Max/MSP. | [Demostración](https://youtu.be/XZEevSec6Kc?si=FowhsuzKWdmnfRDr) | [Git](https://github.com/2605-ac/Monitor-Audio) | [Video](https://youtu.be/XZEevSec6Kc) |
-| 04 | Sonificación de imagen | Traducción de datos e imágenes a sonido. | [Abrir](https://2605-ac.github.io/sonificaci-n-de-imagen/) | [Git](https://github.com/2605-ac/sonificaci-n-de-imagen) | Pendiente |
-| 05 | Audio Visual | Visualización interactiva de audio. | [Abrir](https://2605-ac.github.io/Voice-Lab/) | [Git](https://github.com/2605-ac/Voice-Lab) | Pendiente |
+| 04 | Sonificación de imagen | Traducción de datos e imágenes a sonido. | [Abrir](https://2605-ac.github.io/sonificaci-n-de-imagen/) | [Git](https://github.com/2605-ac/sonificaci-n-de-imagen) | — |
+| 05 | Audio Visual | Visualización interactiva de audio. | [Abrir](https://2605-ac.github.io/Voice-Lab/) | [Git](https://github.com/2605-ac/Voice-Lab) | — |
 | 06 | Penalty Shootout | Videojuego de penales con controlador físico. | [Abrir](https://2605-ac.github.io/Penalty-Shootout/) | [Git](https://github.com/2605-ac/Penalty-Shootout) | [Video](https://youtube.com/shorts/5MluAP-ZHik?si=Aby0jTuMU80zwD-5) |
 | 07 | Energía Monstruosa | Medidor de intensidad de voz con retroalimentación luminosa. | [Abrir](https://2605-ac.github.io/Portafolio/energia-monstruosa.html) | [Git](https://github.com/2605-ac/Energiaa_monstruosa) | [Video](https://youtube.com/shorts/6EmCK0yLP7w?si=mJq5HDEPj-f__eF3) |
-| 08 | BLINK | Cambio de color del cabello mediante parpadeo y visión por computador. | [Abrir](https://2605-ac.github.io/Portafolio/blink.html) | [Git](https://github.com/2605-ac/Blink) | Pendiente |
-| 09 | Realidad Aumentada | Visualización de un automóvil 3D mediante marcador y cámara. | [Abrir](https://2605-ac.github.io/Portafolio/realidad-aumentada.html) | [Git](https://github.com/2605-ac/Realidad_Aumentada) | Pendiente |
-| 10 | Body Lab | Experiencia educativa interactiva sobre hepatitis B. | [Abrir](https://2605-ac.github.io/Portafolio/body-lab.html) | [Git](https://github.com/2605-ac/Body-Lab) | Pendiente |
-| 11 | ORBIT VR | Exploración espacial inmersiva con A-Frame y WebXR. | [Abrir](https://2605-ac.github.io/Portafolio/orbit-vr.html) | [Git](https://github.com/2605-ac/Orbit-VR) | Pendiente |
+| 08 | BLINK | Cambio de color del cabello mediante parpadeo y visión por computador. | [Abrir](https://2605-ac.github.io/Portafolio/blink.html) | [Git](https://github.com/2605-ac/Blink) | — |
+| 09 | Realidad Aumentada | Visualización de un automóvil 3D mediante marcador y cámara. | [Abrir](https://2605-ac.github.io/Portafolio/realidad-aumentada.html) | [Git](https://github.com/2605-ac/Realidad_Aumentada) | — |
+| 10 | Body Lab | Experiencia educativa interactiva sobre hepatitis B. | [Abrir](https://2605-ac.github.io/Portafolio/body-lab.html) | [Git](https://github.com/2605-ac/Body-Lab) | — |
+| 11 | ORBIT VR | Exploración espacial inmersiva con A-Frame y WebXR. | [Abrir](https://2605-ac.github.io/Portafolio/orbit-vr.html) | [Git](https://github.com/2605-ac/Orbit-VR) | — |
 
 ## Tecnologías
 
@@ -39,7 +39,7 @@ Para ejecutarlo localmente, clonar este repositorio, abrir la carpeta en Visual 
 
 ## Documentación del proceso
 
-Los repositorios individuales contienen objetivos, tecnologías, instrucciones y los registros disponibles. La evidencia visual y técnica de las iteraciones y los videos pendientes deben completarse con registros originales del desarrollo. Las portadas no sustituyen la documentación del proceso.
+Los repositorios individuales contienen objetivos, tecnologías, instrucciones y los registros disponibles. Las portadas presentan la identidad visual de cada experiencia.
 
 ## Autora
 
