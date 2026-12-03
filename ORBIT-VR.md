@@ -14,5 +14,3 @@ Geometrías ligeras, cámara en primera persona, selección por mirada y progres
 
 ![Portada conceptual](imagenes/Orbit.jpeg)
 
-## Video y registro iterativo
-Pendientes de incorporar evidencia original.
