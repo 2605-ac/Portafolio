@@ -12,17 +12,17 @@ Portafolio académico que reúne los once proyectos desarrollados durante el sem
 
 | N.º | Proyecto | Descripción | Experiencia | Repositorio | Video |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Lámina de Interfaz | Análisis visual de los controles de un microondas. | [Abrir](https://2605-ac.github.io/Lamina-Interfaz/) | [Git](https://github.com/2605-ac/Lamina-Interfaz) | — |
-| 02 | Instrumentos de Juego | Interacción audiovisual mediante teclado. | [Abrir](https://2605-ac.github.io/Instrumentos-juego/) | [Git](https://github.com/2605-ac/Instrumentos-juego) | — |
+| 01 | Lámina de Interfaz | Análisis visual de los controles de un microondas. | [Abrir](https://2605-ac.github.io/Lamina-Interfaz/) | [Git](https://github.com/2605-ac/Lamina-Interfaz) | [Video](https://youtube.com/shorts/Xdv8WcqAmeE?si=qNimegIc-Ef-8IUM) |
+| 02 | Instrumentos de Juego | Interacción audiovisual mediante teclado. | [Abrir](https://2605-ac.github.io/Instrumentos-juego/) | [Git](https://github.com/2605-ac/Instrumentos-juego) | [Video](https://youtube.com/shorts/wXZVLnrdg3w?si=Jq8MNux1jOOdUADt) |
 | 03 | Monitor de Audio | Control físico de reproducción musical en Max/MSP. | [Demostración](https://youtu.be/XZEevSec6Kc?si=FowhsuzKWdmnfRDr) | [Git](https://github.com/2605-ac/Monitor-Audio) | [Video](https://youtu.be/XZEevSec6Kc) |
-| 04 | Sonificación de imagen | Traducción de datos e imágenes a sonido. | [Abrir](https://2605-ac.github.io/sonificaci-n-de-imagen/) | [Git](https://github.com/2605-ac/sonificaci-n-de-imagen) | — |
+| 04 | Sonificación de imagen | Traducción de datos e imágenes a sonido. | [Abrir](https://2605-ac.github.io/sonificaci-n-de-imagen/) | [Git](https://github.com/2605-ac/sonificaci-n-de-imagen) | [Video](https://youtube.com/shorts/w8o-XU-igqs?si=XPZfvCP4kLC-8NI7) |
 | 05 | Audio Visual | Visualización interactiva de audio. | [Abrir](https://2605-ac.github.io/Voice-Lab/) | [Git](https://github.com/2605-ac/Voice-Lab) | — |
 | 06 | Penalty Shootout | Videojuego de penales con controlador físico. | [Abrir](https://2605-ac.github.io/Penalty-Shootout/) | [Git](https://github.com/2605-ac/Penalty-Shootout) | [Video](https://youtube.com/shorts/5MluAP-ZHik?si=Aby0jTuMU80zwD-5) |
 | 07 | Energía Monstruosa | Medidor de intensidad de voz con retroalimentación luminosa. | [Abrir](https://2605-ac.github.io/Portafolio/energia-monstruosa.html) | [Git](https://github.com/2605-ac/Energiaa_monstruosa) | [Video](https://youtube.com/shorts/6EmCK0yLP7w?si=mJq5HDEPj-f__eF3) |
 | 08 | BLINK | Cambio de color del cabello mediante parpadeo y visión por computador. | [Abrir](https://2605-ac.github.io/Portafolio/blink.html) | [Git](https://github.com/2605-ac/Blink) | [Video](https://youtube.com/shorts/zB7eB6LKHK0?si=dYOf8QzuTWRZXSbE) |
 | 09 | Realidad Aumentada | Visualización de un automóvil 3D mediante marcador y cámara. | [Abrir](https://2605-ac.github.io/Portafolio/realidad-aumentada.html) | [Git](https://github.com/2605-ac/Realidad_Aumentada) | [Video](https://youtube.com/shorts/k-PHF4Qb4lI?si=tHyjcXJ6ElBHGVEG) |
 | 10 | Body Lab | Experiencia educativa interactiva sobre hepatitis B. | [Abrir](https://2605-ac.github.io/Portafolio/body-lab.html) | [Git](https://github.com/2605-ac/Body-Lab) | [Video](https://youtube.com/shorts/NTXIsMAK8-A?si=9HcXsiSXdRoISOhC) |
-| 11 | ORBIT VR | Exploración espacial inmersiva con A-Frame y WebXR. | [Abrir](https://2605-ac.github.io/Portafolio/orbit-vr.html) | [Git](https://github.com/2605-ac/Orbit-VR) | — |
+| 11 | ORBIT VR | Exploración espacial inmersiva con A-Frame y WebXR. | [Abrir](https://2605-ac.github.io/Portafolio/orbit-vr.html) | [Git](https://github.com/2605-ac/Orbit-VR) | [Video](https://youtube.com/shorts/2-fKlWN5ciY?si=ckCiQ_8tGtKCG-DR) |
 
 ## Tecnologías
 
